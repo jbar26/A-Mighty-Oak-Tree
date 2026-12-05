@@ -36,5 +36,27 @@ public class App {
       System.out.println("Root Right Left: " + nodeOne.right().left());
       System.out.println("Root Right Right: " + nodeOne.right().right());
 
+
+      Node rootInteger = new Node(2);
+      Node leftChildInteger = new Node(1);
+      Node rightChildInteger = new Node(3);
+
+      rootInteger.setLeft(leftChildInteger);
+      rootInteger.setRight(rightChildInteger);
+      System.out.println("Integer Tree root: " + rootInteger);
+      System.out.println("Integer Tree left Child: " + rootInteger.left());
+      System.out.println("Integer Tree right Child: " + rootInteger.right());
+
+      Node rootString = new Node("M");
+      Node leftChildString = new Node("E");
+      Node rightChildString = new Node("R");
+
+      rootString.setLeft(leftChildString);
+      rootString.setRight(rightChildString);
+      System.out.println("Integer Tree root: " + rootString);
+      System.out.println("Integer Tree left Child: " + rootString.left());
+      System.out.println("Integer Tree right Child: " + rootString.right());
+
+
     }
 }

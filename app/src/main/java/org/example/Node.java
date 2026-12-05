@@ -1,14 +1,14 @@
-package org.example;
+ package org.example;
 
-public class Node
+public class Node <T>
 {
     Node left;
     Node right;
-    Squirrel data;
+    T data;
 
-    public Node(Squirrel s)
+    public Node(T someObject)
     {
-        data = s;
+        data = someObject;
         left = null;
         right = null;
     }
